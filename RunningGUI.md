@@ -23,6 +23,8 @@ Either **DEB** or **RPM** can be selected. When choosing a type of package not d
 
 ![Bundle sources for DEB](images/steps/2_bundle_sources_deb.png)
 
+For Debian packages, there is also the possibility of signing the package (user name and e-mail provided in further steps will be used to generate a GPG key, if not already available).
+
 ![Bundle sources for RPM](images/steps/2_bundle_sources_rpm.png)
 
 Besides, the bundle mode can run in *Simple*, *Manual* and *Advanced* mode.
